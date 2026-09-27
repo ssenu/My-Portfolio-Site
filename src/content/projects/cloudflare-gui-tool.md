@@ -8,8 +8,9 @@ images:
 github: https://github.com/ssenu/cloudflare-gui-tool
 tech: [Python, Cloudflare Tunnel, SSH, Docker, Tailscale]
 period: "2026.08 ~ 진행 중"
+members: { ko: "박찬우", en: "Chanwoo Park" }
 featured: true
-order: 2
+order: 3
 ---
 
 <!-- ko -->

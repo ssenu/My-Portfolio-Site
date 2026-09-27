@@ -37,6 +37,7 @@ const rendered = projects.map((p) => ({
       <div class="pm-info">
     <h2>{p.data.title[lang]}</h2>
     <p class="pm-period">{p.data.period}</p>
+    {p.data.members && <p class="pm-members">{t(lang, 'modal.members')} · {p.data.members[lang]}</p>}
     <ul class="pm-tech">{p.data.tech.map((tech) => <li>{tech}</li>)}</ul>
     <div class="pm-actions">
       <a class="btn" href={p.data.github} target="_blank" rel="noopener">{t(lang, 'modal.github')}</a>
@@ -96,7 +97,8 @@ const rendered = projects.map((p) => ({
     border: 2px solid transparent; background-clip: content-box; }
   .pm-info:hover::-webkit-scrollbar-thumb { background: var(--muted); background-clip: content-box; }
   .pm-info::-webkit-scrollbar-thumb:hover { background: var(--accent); background-clip: content-box; }
-  .pm-period { color: var(--muted); margin: 4px 0 12px; }
+  .pm-period { color: var(--muted); margin: 4px 0 4px; }
+  .pm-members { color: var(--muted); font-size: 0.9rem; margin-bottom: 12px; }
   .pm-tech { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
   .pm-tech li { background: var(--card); border: 1px solid var(--border); border-radius: 999px;
     padding: 2px 12px; font-size: 0.85rem; }

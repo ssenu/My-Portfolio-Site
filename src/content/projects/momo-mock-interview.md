@@ -10,6 +10,7 @@ github: https://github.com/4thIS/Woo-MoMo-Project
 demo: https://momo.ssenu.cloud/
 tech: [WebGPU, Gemma 4, Supertonic TTS, Claude Code, TDD]
 period: "2026.09"
+members: { ko: "박찬우, 이우진", en: "Chanwoo Park, Woojin Lee" }
 featured: true
 order: 1
 ---

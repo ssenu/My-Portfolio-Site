@@ -9,7 +9,7 @@
 - `![[이미지]]`는 `첨부파일/`에서 `public/images/projects/<slug>/`로 복사(1MB 이상이면 900px 내외로 리사이즈) 후 frontmatter `images[]`에 등록. **볼트에 등장하는 첫 이미지가 대표사진 = images[0] = thumbnail.**
 
 1. `src/content/projects/<slug>.md` 생성 (slug는 kebab-case 영문).
-2. frontmatter 필수 필드: title{ko,en}, summary{ko,en}, thumbnail, github, tech[], period, order. 선택: images[], demo, featured.
+2. frontmatter 필수 필드: title{ko,en}, summary{ko,en}, thumbnail, github, tech[], period, order. 선택: images[], demo(볼트 표의 "서비스" 행), members{ko,en}(볼트 표의 "작업자" 행, en은 이름 영문 표기), featured.
    - `images[]`는 프로젝트 모달의 사진 캐러셀에 순서대로 표시된다 (첫 장 = 대표사진). 비어 있으면 thumbnail 한 장만 표시.
 3. 본문은 `<!-- ko -->` 섹션 다음 `<!-- en -->` 섹션 순서로 작성 (마커 필수, ko가 먼저).
 4. 이미지는 `public/images/projects/<slug>/`에 배치. 썸네일 권장 800×600 webp.

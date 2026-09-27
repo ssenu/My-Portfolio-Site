@@ -8,6 +8,7 @@ images:
 github: https://github.com/4thIS/Hackathon-Woo-mjc-club
 tech: [Python, Vue, Docker, AI, GitHub API]
 period: "2026.08 (해커톤)"
+members: { ko: "박찬우, 이우진, 김태희", en: "Chanwoo Park, Woojin Lee, Taehee Kim" }
 featured: true
 order: 4
 ---

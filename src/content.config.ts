@@ -16,6 +16,7 @@ const projects = defineCollection({
     demo: z.string().url().optional(),
     tech: z.array(z.string()),
     period: z.string(),
+    members: localized.optional(), // 작업자 (볼트 표의 "작업자" 행)
     featured: z.boolean().default(false),
     order: z.number(),
   }),
