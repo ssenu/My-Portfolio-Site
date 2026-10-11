@@ -10,7 +10,7 @@ tech: [Python, Cloudflare Tunnel, SSH, Docker, Tailscale]
 period: "2026.08 ~ 진행 중"
 members: { ko: "박찬우", en: "Chanwoo Park" }
 featured: true
-order: 3
+order: 4
 ---
 
 <!-- ko -->

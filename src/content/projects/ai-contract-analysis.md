@@ -12,7 +12,7 @@ tech: [Claude API, RAG, pgvector, bge-m3, Vue, TypeScript, Python]
 period: "2026.07.06 ~ 2026.08.30"
 members: { ko: "박찬우, 이우진, 봉준표, 박효민", en: "Chanwoo Park, Woojin Lee, Junpyo Bong, Hyomin Park" }
 featured: true
-order: 2
+order: 3
 ---
 
 <!-- ko -->
