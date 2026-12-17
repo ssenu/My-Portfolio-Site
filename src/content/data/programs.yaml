@@ -22,3 +22,15 @@
   org: { ko: "고용노동부·청년일경험 통합지원센터", en: "Ministry of Employment & Labor · Youth Work Experience Support Center" }
   period: "2026.07.06 ~ 2026.08.30"
   scan: "/images/achievements/program-youth-work-experience-2026.jpg"
+- id: program-claude-code-2026
+  name: { ko: "2026년도 하계 AI 비교과 프로그램 수료", en: "2026 Summer AI Extracurricular Program Completion" }
+  detail: { ko: "Claude Code 기반 AI 코딩 배우기 (32h)", en: "Learning AI Coding with Claude Code (32h)" }
+  org: { ko: "명지전문대학 AI학과지원팀", en: "AI Department Support Team, Myongji College" }
+  period: "2026.07.14 ~ 2026.08.05"
+  scan: "/images/achievements/program-claude-code-2026.jpg"
+- id: program-youth-work-experience-2026-2
+  name: { ko: "2026년도 청년 일경험 지원사업 수료", en: "2026 Youth Work Experience Program Completion" }
+  detail: { ko: "임베디드 웹 기반 실시간 매장 메뉴보드 관리 솔루션 (8주, IT 앱개발)", en: "Embedded-web real-time store menu board management solution (8 weeks, IT app development)" }
+  org: { ko: "고용노동부·청년일경험 통합지원센터", en: "Ministry of Employment & Labor · Youth Work Experience Support Center" }
+  period: "2026.10.05 ~ 2026.11.29"
+  scan: "/images/achievements/program-youth-work-experience-2026-2.jpg"

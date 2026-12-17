@@ -6,7 +6,8 @@ interface Props { lang: Lang }
 const { lang } = Astro.props;
 const awards = await getCollection('awards');
 const programs = await getCollection('programs');
-const scans = [...awards, ...programs].filter((a) => a.data.scan);
+const awardScans = awards.filter((a) => a.data.scan);
+const programScans = programs.filter((a) => a.data.scan);
 ---
 <section id="achievements" class="section" data-reveal data-achievements>
   <h2 class="section-title">{t(lang, 'section.achievements')}</h2>
@@ -36,7 +37,16 @@ const scans = [...awards, ...programs].filter((a) => a.data.scan);
       </ul>
     </div>
     <div class="ach-scans">
-      {scans.map((a) => (
+      {awardScans.map((a) => (
+        <button class="ach-scan" data-id={a.data.id} data-lightbox={a.data.scan}
+          aria-label={a.data.name[lang]}>
+          <img src={a.data.scan} alt={a.data.name[lang]} loading="lazy" />
+        </button>
+      ))}
+      {awardScans.length > 0 && programScans.length > 0 && (
+        <div class="ach-scan-break" aria-hidden="true"></div>
+      )}
+      {programScans.map((a) => (
         <button class="ach-scan" data-id={a.data.id} data-lightbox={a.data.scan}
           aria-label={a.data.name[lang]}>
           <img src={a.data.scan} alt={a.data.name[lang]} loading="lazy" />
@@ -59,6 +69,8 @@ const scans = [...awards, ...programs].filter((a) => a.data.scan);
   .ach-scan img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; }
   .ach-scan.is-linked, .ach-scan:hover { transform: scale(1.06); border-color: var(--accent); }
   .ach-scans:has(.is-linked) .ach-scan:not(.is-linked) { opacity: 0.45; }
+  /* 상장 / 수료증 사이 구분: 새 줄에서 시작하고 가는 선으로 나눔 */
+  .ach-scan-break { grid-column: 1 / -1; height: 1px; margin: 12px 0; background: var(--border); }
   @media (max-width: 720px) { .ach-grid { grid-template-columns: 1fr; } }
 </style>
 <script>
